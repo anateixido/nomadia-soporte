@@ -4,8 +4,8 @@ Mesa de soporte para Nomadia Travel. Lee los correos de las agencias, los clasif
 
 Prueba técnica de Fusuma Advisory.
 
-- App desplegada: `<URL de Vercel>`
-- Repositorio: `<URL de GitHub>`
+- App desplegada: https://nomadia-soporte-fuo9.vercel.app
+- Repositorio: https://github.com/anateixido/nomadia-soporte/tree/main
 
 Stack: Next.js 15 con TypeScript estricto, Supabase (Postgres, Auth y RLS), Vercel AI SDK con Gemini y despliegue en Vercel.
 
